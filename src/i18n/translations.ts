@@ -55,7 +55,7 @@ export const translations = {
       profile: 'Profile',
     },
     home: {
-      greeting: 'Namaste',
+      greeting: 'Hello',
       pendingDetailsTitle: 'Some profile details are pending',
       pendingDetailsDesc: 'Complete your education, family, about me, and photo so matches can find you.',
       completeNow: 'Complete Now',
