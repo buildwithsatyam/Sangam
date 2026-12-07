@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Sangam Matrimony",
+    "slug": "sangam-matrimony",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#5C0E1D",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.sangam.matrimony"
+    },
+    "android": {
+      "package": "com.sangam.matrimony",
+      "adaptiveIcon": {
+        "backgroundColor": "#5C0E1D",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "output": "single"
+    },
+    "experiments": {
+      "baseUrl": "/Sangam"
+    },
+    "plugins": [
+      "expo-image"
+    ]
+  }
+}
